@@ -6,5 +6,7 @@
 <p>Time of alarm. Only considers the first one in the proper format. Default alarm goes off after five minutes./<p>
 <h3>-h</h3><p>Shows this help and quits</p>
 <h3>msg<h3><p>Message to show</p>
-	MORE To make a stable recurring alarm with this program, use crontab -e. You may want to read man crontab first
-	BUGS\n\tCurrently it does not deal well with +0[h,m]|+00:00 due to the way POSIX timers are implemented\n\tOther bugs are to be expected. If found mail info to davidsotomarchena@protonmail.com\n\n\n
+<h2>MORE</h2> To make a stable recurring alarm with this program, use crontab -e. You may want to read man crontab first
+<h2>BUGS</h2>
+* Currently it does not deal well with +0[h,m]|+00:00 due to the way POSIX timers are implemented
+* Other bugs are to be expected. If found mail info to davidsotomarchena@protonmail.com
