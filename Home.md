@@ -1,7 +1,7 @@
 <h1>alarmclock</h1>
-	SYNOPSYS\n\talarmclock [OPTIONS] 
-	DESCRIPTION\n"
-	\tThis is an alarm clock sloppily implemented in C. It sounds the bell and reproduces an optional message after some time.\n\n"
+<par><h2>Synopsys</h2>alarmclock [OPTIONS]</par> 
+<h2>Description</h2>
+<par>This is an alarm clock sloppily implemented in C. It sounds the bell and reproduces an optional message after some time.</par>
 	\tHH:MM,+HH:MM,+HHh,+MMm\n\t\tTime of alarm. Only considers the first one in the proper format. Default alarm goes off after five minutes.\n
 	\t-h\n\t\tShows this help and quits\n
 	\tmsg\n\t\tMessage to show\n
